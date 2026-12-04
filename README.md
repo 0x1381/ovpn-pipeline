@@ -2,9 +2,9 @@
 
 Auto-refreshed by GitHub Actions. **Only reachable servers are listed.**
 
-- Last update: **Fri, 04 Dec 2026 16:17:40 GMT**
-- Healthy servers found: **58**
-- Saved in this repo: **58** (limit 150)
+- Last update: **Fri, 04 Dec 2026 23:24:50 GMT**
+- Healthy servers found: **60**
+- Saved in this repo: **60** (limit 150)
 
 ## Usage
 
@@ -19,61 +19,63 @@ Auto-refreshed by GitHub Actions. **Only reachable servers are listed.**
 
 | Country | Host | IP | Port | Proto | Ping | Speed | Score | Config |
 |---------|------|----|------|-------|------|-------|-------|--------|
-| JP | undefined | 219.100.37.223 | 443 | tcp | 12ms | 20.64 | 31.7 | [⬇](./configs/JP_a3059dba69.ovpn) |
-| JP | undefined | 219.100.37.167 | 443 | tcp | 17ms | 29.48 | 29.5 | [⬇](./configs/JP_ce6c3abc3f.ovpn) |
-| JP | undefined | 219.100.37.198 | 443 | tcp | 9ms | 19.50 | 28.1 | [⬇](./configs/JP_3b0eb0d83d.ovpn) |
-| JP | undefined | 219.100.37.126 | 443 | tcp | 31ms | 17.97 | 26.9 | [⬇](./configs/JP_59f5f2d100.ovpn) |
-| JP | undefined | 219.100.37.221 | 443 | tcp | 10ms | 15.54 | 26.2 | [⬇](./configs/JP_869d2eb062.ovpn) |
-| JP | undefined | 219.100.37.187 | 443 | tcp | 17ms | 26.35 | 26.0 | [⬇](./configs/JP_b0e208c90a.ovpn) |
-| JP | undefined | 219.100.37.27 | 443 | tcp | 13ms | 19.39 | 24.7 | [⬇](./configs/JP_711b4b8ed0.ovpn) |
-| JP | undefined | 219.100.37.183 | 443 | tcp | 20ms | 49.78 | 24.0 | [⬇](./configs/JP_49ad0fa2c3.ovpn) |
-| JP | undefined | 219.100.37.85 | 443 | tcp | 8ms | 42.80 | 21.6 | [⬇](./configs/JP_51905f5a43.ovpn) |
-| JP | undefined | 219.100.37.20 | 443 | tcp | 14ms | 20.86 | 19.8 | [⬇](./configs/JP_b67866b2ff.ovpn) |
-| JP | undefined | 219.100.37.199 | 443 | tcp | 10ms | 21.31 | 19.1 | [⬇](./configs/JP_4ebb535b83.ovpn) |
-| JP | undefined | 219.100.37.84 | 443 | tcp | 10ms | 23.44 | 18.1 | [⬇](./configs/JP_a8cb081be3.ovpn) |
-| JP | undefined | 219.100.37.58 | 443 | tcp | 31ms | 18.63 | 18.0 | [⬇](./configs/JP_b4bf315985.ovpn) |
-| JP | undefined | 219.100.37.16 | 443 | tcp | 22ms | 19.68 | 17.6 | [⬇](./configs/JP_9601bd0ed8.ovpn) |
-| JP | undefined | 219.100.37.103 | 443 | tcp | 11ms | 19.22 | 17.1 | [⬇](./configs/JP_5661a3b904.ovpn) |
-| JP | undefined | 219.100.37.32 | 443 | tcp | 13ms | 41.93 | 15.9 | [⬇](./configs/JP_a102820763.ovpn) |
-| JP | undefined | 219.100.37.30 | 443 | tcp | 11ms | 17.31 | 15.9 | [⬇](./configs/JP_18312b114b.ovpn) |
-| JP | undefined | 126.91.218.92 | 1270 | tcp | 5ms | 20.46 | 15.6 | [⬇](./configs/JP_0288cefd4d.ovpn) |
-| JP | undefined | 113.153.88.108 | 1566 | tcp | 8ms | 5.08 | 15.3 | [⬇](./configs/JP_cae175d12c.ovpn) |
-| JP | undefined | 223.133.172.21 | 1735 | tcp | 11ms | 18.55 | 14.8 | [⬇](./configs/JP_94c4735107.ovpn) |
-| KR | undefined | 121.146.152.111 | 1743 | tcp | 34ms | 8.04 | 14.7 | [⬇](./configs/KR_abe430d805.ovpn) |
-| JP | undefined | 219.100.37.168 | 443 | tcp | 19ms | 24.45 | 14.6 | [⬇](./configs/JP_0fbbb14ba4.ovpn) |
-| JP | undefined | 115.179.206.241 | 443 | tcp | 14ms | 42.49 | 14.5 | [⬇](./configs/JP_88ab13b737.ovpn) |
-| KR | undefined | 211.216.167.19 | 1954 | tcp | 35ms | 4.13 | 14.5 | [⬇](./configs/KR_9419cdb542.ovpn) |
-| RO | undefined | 217.138.212.62 | 443 | tcp | 3ms | 52.98 | 14.3 | [⬇](./configs/RO_33f7be0b36.ovpn) |
-| KR | undefined | 59.6.114.202 | 1941 | tcp | 31ms | 29.80 | 14.3 | [⬇](./configs/KR_ce894aea76.ovpn) |
-| KR | undefined | 121.149.141.149 | 1292 | tcp | 32ms | 6.66 | 14.2 | [⬇](./configs/KR_2b3e6a333c.ovpn) |
-| KR | undefined | 211.194.138.171 | 1524 | tcp | 29ms | 5.42 | 14.1 | [⬇](./configs/KR_1092f7dc73.ovpn) |
-| KR | undefined | 114.205.246.213 | 1463 | tcp | 32ms | 6.42 | 13.9 | [⬇](./configs/KR_6a02368f8c.ovpn) |
-| KR | undefined | 122.42.200.46 | 1574 | tcp | 37ms | 37.62 | 13.0 | [⬇](./configs/KR_bfa3483232.ovpn) |
-| JP | undefined | 219.100.37.197 | 443 | tcp | 8ms | 19.04 | 12.7 | [⬇](./configs/JP_d82f0d7927.ovpn) |
-| JP | undefined | 219.100.37.207 | 443 | tcp | 12ms | 21.09 | 12.4 | [⬇](./configs/JP_67bfa15199.ovpn) |
-| JP | undefined | 110.54.126.138 | 1483 | tcp | 21ms | 27.63 | 12.3 | [⬇](./configs/JP_ff8f7889b4.ovpn) |
-| RU | undefined | 37.21.176.106 | 1897 | tcp | 78ms | 0.00 | 9.8 | [⬇](./configs/RU_76374941f4.ovpn) |
-| JP | undefined | 118.104.103.185 | 1895 | tcp | 7ms | 222.27 | 9.2 | [⬇](./configs/JP_12918d7bba.ovpn) |
-| JP | undefined | 111.106.171.215 | 1941 | tcp | 13ms | 6.21 | 8.9 | [⬇](./configs/JP_3a9e486cb3.ovpn) |
-| JP | undefined | 153.203.26.185 | 1674 | tcp | 10ms | 5.42 | 8.8 | [⬇](./configs/JP_fcd0a536fc.ovpn) |
-| JP | undefined | 59.171.224.115 | 1470 | tcp | 18ms | 25.24 | 8.8 | [⬇](./configs/JP_027ce34a36.ovpn) |
-| JP | undefined | 126.34.190.224 | 1449 | tcp | 6ms | 9.03 | 8.8 | [⬇](./configs/JP_ff4ced885e.ovpn) |
-| JP | undefined | 36.13.158.166 | 1367 | tcp | 3ms | 87.92 | 8.8 | [⬇](./configs/JP_704762daf8.ovpn) |
-| JP | undefined | 207.65.181.159 | 1270 | tcp | 2ms | 8.05 | 8.4 | [⬇](./configs/JP_029f9a563b.ovpn) |
-| KR | undefined | 175.209.249.95 | 1872 | tcp | 28ms | 9.57 | 8.4 | [⬇](./configs/KR_5771797f40.ovpn) |
-| JP | undefined | 103.152.178.63 | 443 | tcp | 20ms | 3.38 | 8.3 | [⬇](./configs/JP_ae1436bb9f.ovpn) |
-| KR | undefined | 118.36.86.149 | 995 | tcp | 32ms | 9.97 | 8.2 | [⬇](./configs/KR_ad20e37c92.ovpn) |
-| KR | undefined | 182.213.78.216 | 995 | tcp | 37ms | 81.94 | 8.0 | [⬇](./configs/KR_cfb4a74151.ovpn) |
-| KR | undefined | 220.70.7.251 | 1259 | tcp | 30ms | 43.17 | 7.9 | [⬇](./configs/KR_1ddfaffaf1.ovpn) |
-| KR | undefined | 119.77.99.66 | 1384 | tcp | 41ms | 5.24 | 7.5 | [⬇](./configs/KR_3b5a5dfcff.ovpn) |
-| KR | undefined | 112.165.31.229 | 1682 | tcp | 30ms | 2.40 | 7.4 | [⬇](./configs/KR_39a2d58097.ovpn) |
-| JP | undefined | 110.67.14.151 | 1257 | tcp | 3ms | 35.60 | 6.5 | [⬇](./configs/JP_4edd6a9e3b.ovpn) |
-| JP | undefined | 42.144.229.118 | 1877 | tcp | 4ms | 7.55 | 6.4 | [⬇](./configs/JP_523d37b459.ovpn) |
-| KR | undefined | 61.102.110.135 | 995 | tcp | 29ms | 5.65 | 5.9 | [⬇](./configs/KR_7a644d4351.ovpn) |
-| KR | undefined | 175.202.66.44 | 1828 | tcp | 33ms | 9.67 | 5.7 | [⬇](./configs/KR_85a33f66a0.ovpn) |
-| KR | undefined | 221.159.64.214 | 1686 | tcp | 27ms | 9.45 | 5.5 | [⬇](./configs/KR_12c26ab909.ovpn) |
-| KR | undefined | 182.222.119.248 | 995 | tcp | 43ms | 48.88 | 5.4 | [⬇](./configs/KR_ea0aed85eb.ovpn) |
-| RU | undefined | 37.193.72.48 | 1898 | tcp | 52ms | 15.55 | 5.0 | [⬇](./configs/RU_7e9536f462.ovpn) |
-| JP | undefined | 59.170.124.46 | 1601 | tcp | 251ms | 23.70 | 4.2 | [⬇](./configs/JP_215723a110.ovpn) |
-| RU | undefined | 80.70.96.50 | 1926 | tcp | 0ms | 3.69 | 4.1 | [⬇](./configs/RU_e5197d4e48.ovpn) |
-| JP | undefined | 60.146.97.234 | 1474 | tcp | 8ms | 6.19 | 3.7 | [⬇](./configs/JP_70d6ae9cb0.ovpn) |
+| JP | undefined | 219.100.37.102 | 443 | tcp | 18ms | 24.26 | 28.8 | [⬇](./configs/JP_cd92337d4e.ovpn) |
+| JP | undefined | 219.100.37.25 | 443 | tcp | 8ms | 23.88 | 28.6 | [⬇](./configs/JP_bb7ffb212b.ovpn) |
+| JP | undefined | 219.100.37.124 | 443 | tcp | 14ms | 28.19 | 28.4 | [⬇](./configs/JP_010ff6c0a3.ovpn) |
+| JP | undefined | 219.100.37.193 | 443 | tcp | 23ms | 28.37 | 27.8 | [⬇](./configs/JP_61e0ed720b.ovpn) |
+| JP | undefined | 219.100.37.91 | 443 | tcp | 9ms | 23.44 | 27.6 | [⬇](./configs/JP_1ec96973a3.ovpn) |
+| JP | undefined | 219.100.37.217 | 443 | tcp | 33ms | 17.63 | 27.0 | [⬇](./configs/JP_234f5e47e6.ovpn) |
+| JP | undefined | 219.100.37.177 | 443 | tcp | 18ms | 74.03 | 26.3 | [⬇](./configs/JP_2d48789d14.ovpn) |
+| JP | undefined | 219.100.37.178 | 443 | tcp | 15ms | 63.40 | 25.9 | [⬇](./configs/JP_3b52959a2a.ovpn) |
+| JP | undefined | 219.100.37.171 | 443 | tcp | 12ms | 20.41 | 24.8 | [⬇](./configs/JP_6c6800b42a.ovpn) |
+| JP | undefined | 219.100.37.52 | 443 | tcp | 15ms | 38.83 | 24.4 | [⬇](./configs/JP_86dff49ea9.ovpn) |
+| JP | undefined | 219.100.37.85 | 443 | tcp | 18ms | 54.56 | 22.7 | [⬇](./configs/JP_51905f5a43.ovpn) |
+| JP | undefined | 219.100.37.225 | 443 | tcp | 13ms | 17.53 | 20.7 | [⬇](./configs/JP_e2b85212be.ovpn) |
+| JP | undefined | 219.100.37.28 | 443 | tcp | 29ms | 21.92 | 17.9 | [⬇](./configs/JP_a9b4f4def6.ovpn) |
+| JP | undefined | 219.100.37.104 | 443 | tcp | 19ms | 20.60 | 17.3 | [⬇](./configs/JP_a6762145e4.ovpn) |
+| JP | undefined | 219.100.37.206 | 443 | tcp | 11ms | 20.58 | 17.3 | [⬇](./configs/JP_c1c9fea324.ovpn) |
+| JP | undefined | 219.100.37.27 | 443 | tcp | 11ms | 18.68 | 16.3 | [⬇](./configs/JP_711b4b8ed0.ovpn) |
+| JP | undefined | 121.107.80.58 | 1536 | tcp | 4ms | 6.83 | 15.5 | [⬇](./configs/JP_00a5796f65.ovpn) |
+| JP | undefined | 118.105.173.63 | 1862 | tcp | 10ms | 2.94 | 15.3 | [⬇](./configs/JP_3d1267c405.ovpn) |
+| KR | undefined | 221.151.149.159 | 1792 | tcp | 28ms | 4.96 | 15.0 | [⬇](./configs/KR_04263c2072.ovpn) |
+| JP | undefined | 122.23.188.196 | 1663 | tcp | 8ms | 7.90 | 15.0 | [⬇](./configs/JP_ad9cffd0c0.ovpn) |
+| JP | undefined | 118.156.137.250 | 1253 | tcp | 3ms | 56.36 | 14.9 | [⬇](./configs/JP_0fbdd186e6.ovpn) |
+| KR | undefined | 211.197.16.167 | 995 | tcp | 33ms | 78.11 | 14.8 | [⬇](./configs/KR_fb8d055789.ovpn) |
+| JP | undefined | 116.220.123.35 | 995 | tcp | 14ms | 12.15 | 14.7 | [⬇](./configs/JP_75a05a134e.ovpn) |
+| JP | undefined | 153.134.150.194 | 1397 | tcp | 3ms | 35.58 | 14.7 | [⬇](./configs/JP_695f232171.ovpn) |
+| JP | undefined | 153.125.118.19 | 1448 | tcp | 7ms | 9.62 | 14.7 | [⬇](./configs/JP_8efe8af2c2.ovpn) |
+| JP | undefined | 27.84.184.174 | 1292 | tcp | 5ms | 56.17 | 14.3 | [⬇](./configs/JP_ee49acf6af.ovpn) |
+| RO | undefined | 217.138.212.62 | 443 | tcp | 3ms | 61.69 | 14.2 | [⬇](./configs/RO_33f7be0b36.ovpn) |
+| JP | undefined | 115.179.206.241 | 443 | tcp | 13ms | 95.80 | 14.0 | [⬇](./configs/JP_88ab13b737.ovpn) |
+| KR | undefined | 121.165.121.91 | 995 | tcp | 33ms | 5.33 | 13.9 | [⬇](./configs/KR_4702a4d27f.ovpn) |
+| KR | undefined | 175.123.66.109 | 995 | tcp | 36ms | 35.03 | 13.4 | [⬇](./configs/KR_136b737603.ovpn) |
+| KR | undefined | 121.154.37.176 | 995 | tcp | 28ms | 2.43 | 13.4 | [⬇](./configs/KR_571078d3f7.ovpn) |
+| JP | undefined | 126.77.139.139 | 1852 | tcp | 17ms | 26.57 | 12.6 | [⬇](./configs/JP_55fdd86b32.ovpn) |
+| KR | undefined | 121.130.218.120 | 1428 | tcp | 32ms | 41.36 | 12.0 | [⬇](./configs/KR_21d55f5280.ovpn) |
+| JP | undefined | 219.100.37.32 | 443 | tcp | 13ms | 39.09 | 11.8 | [⬇](./configs/JP_a102820763.ovpn) |
+| KR | undefined | 211.194.138.171 | 1524 | tcp | 32ms | 0.76 | 11.2 | [⬇](./configs/KR_1092f7dc73.ovpn) |
+| JP | undefined | 125.102.114.50 | 1195 | tcp | 14ms | 0.06 | 9.8 | [⬇](./configs/JP_e0e554c866.ovpn) |
+| NL | undefined | 217.120.147.214 | 1574 | tcp | 11ms | 22.68 | 9.7 | [⬇](./configs/NL_a75bae0814.ovpn) |
+| JP | undefined | 60.119.28.180 | 1702 | tcp | 4ms | 46.00 | 9.6 | [⬇](./configs/JP_a1327d7d1a.ovpn) |
+| PL | undefined | 83.9.100.82 | 1345 | tcp | 5ms | 15.85 | 9.3 | [⬇](./configs/PL_9f551db43a.ovpn) |
+| JP | undefined | 118.240.250.95 | 1343 | udp | 2ms | 17.85 | 9.0 | [⬇](./configs/JP_ef27a4af0f.ovpn) |
+| JP | undefined | 133.114.223.195 | 1519 | tcp | 2ms | 23.25 | 8.9 | [⬇](./configs/JP_15b4693430.ovpn) |
+| KR | undefined | 221.165.223.62 | 995 | tcp | 28ms | 9.07 | 8.8 | [⬇](./configs/KR_f75cfbb669.ovpn) |
+| JP | undefined | 103.152.178.63 | 443 | tcp | 20ms | 3.04 | 8.7 | [⬇](./configs/JP_ae1436bb9f.ovpn) |
+| KR | undefined | 121.164.37.163 | 1672 | tcp | 32ms | 7.30 | 8.5 | [⬇](./configs/KR_9632868d58.ovpn) |
+| JP | undefined | 220.147.184.189 | 1588 | tcp | 22ms | 9.50 | 8.4 | [⬇](./configs/JP_1d579604b4.ovpn) |
+| KR | undefined | 121.130.135.22 | 995 | tcp | 32ms | 7.70 | 8.3 | [⬇](./configs/KR_3829e7a3ae.ovpn) |
+| KR | undefined | 110.34.105.45 | 1714 | tcp | 35ms | 8.98 | 8.2 | [⬇](./configs/KR_8da5b2e8b0.ovpn) |
+| KR | undefined | 14.33.34.12 | 1470 | tcp | 33ms | 49.57 | 8.2 | [⬇](./configs/KR_546f41a92f.ovpn) |
+| KR | undefined | 106.244.202.130 | 1455 | tcp | 39ms | 89.21 | 8.2 | [⬇](./configs/KR_01ddc90a5b.ovpn) |
+| JP | undefined | 180.198.201.15 | 1640 | tcp | 8ms | 92.18 | 7.3 | [⬇](./configs/JP_417940bd17.ovpn) |
+| JP | undefined | 126.66.183.189 | 1409 | tcp | 3ms | 36.94 | 6.9 | [⬇](./configs/JP_5a032d8fd2.ovpn) |
+| JP | undefined | 124.212.251.101 | 1968 | tcp | 3ms | 32.59 | 6.9 | [⬇](./configs/JP_8a2f8fa761.ovpn) |
+| JP | undefined | 124.143.105.110 | 1244 | tcp | 7ms | 9.13 | 6.5 | [⬇](./configs/JP_cbd049ac18.ovpn) |
+| JP | undefined | 180.220.42.40 | 1253 | tcp | 20ms | 20.45 | 6.3 | [⬇](./configs/JP_abe0e22d50.ovpn) |
+| KR | undefined | 210.113.66.118 | 1569 | tcp | 30ms | 21.60 | 6.1 | [⬇](./configs/KR_3f62d1855d.ovpn) |
+| NO | undefined | 84.49.148.241 | 1718 | tcp | 10ms | 2.10 | 6.1 | [⬇](./configs/NO_892ad02eba.ovpn) |
+| KR | undefined | 183.101.245.95 | 48752 | udp | 1ms | 29.58 | 5.9 | [⬇](./configs/KR_27cf09c235.ovpn) |
+| EE | undefined | 104.238.31.144 | 1896 | tcp | 35ms | 3.88 | 5.7 | [⬇](./configs/EE_19ad0ed1db.ovpn) |
+| KR | undefined | 110.15.23.73 | 1289 | tcp | 36ms | 9.60 | 5.7 | [⬇](./configs/KR_b2884fec9f.ovpn) |
+| KR | undefined | 175.204.195.177 | 1612 | tcp | 30ms | 39.21 | 5.6 | [⬇](./configs/KR_5bc5e95d34.ovpn) |
